@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBIT – mini planetárium</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+<header><a class="brand" href="#"><b>✦</b> ORBIT <span>/ mini planetárium</span></a><small>● ÉLŐ SZIMULÁCIÓ</small></header>
+<section class="intro"><p class="eyebrow">EGY KIS KOZMIKUS JÁTSZÓTÉR</p><h1>Utazás a <em>Naprendszerben.</em></h1><p>Figyeld meg, hogyan keringenek a bolygók a Nap körül. Kattints valamelyikre, és ismerkedj meg vele!</p></section>
+<section class="universe">
+<div class="universe-head"><div><p class="eyebrow">NAPRENDSZER / FELÜLNÉZET</p><h2>Bolygópályák</h2></div><small>● Keringő bolygók</small></div>
+<div class="canvas-wrap"><canvas id="solar-system" aria-label="Animált Naprendszer"></canvas><span>KATTINTS EGY BOLYGÓRA</span></div>
+<div class="controls"><div><button id="pause">Ⅱ Szünet</button><button id="reset">↺ Alaphelyzet</button></div><label>Szimuláció sebessége <strong id="speed-value">1×</strong><input id="speed" type="range" min="0" max="4" step=".25" value="1"></label></div>
+</section>
+<section class="info" aria-live="polite"><div class="planet-icon" id="planet-icon">☉</div><div><p class="eyebrow" id="planet-type">A NAPRENDSZER CSILLAGA</p><h2 id="planet-name">A Nap</h2><p id="planet-description">A Naprendszer központi csillaga. Hatalmas gravitációja tartja pályán a bolygókat.</p></div><aside><small>ÉRDEKESSÉG</small><strong id="planet-fact">A Naprendszer tömegének több mint 99%-át a Nap adja.</strong></aside></section>
+<footer><span>ORBIT / 01</span><span>Tanulóprojekt · Vanilla JavaScript + Canvas</span></footer>
+</main>
+</body></html>
